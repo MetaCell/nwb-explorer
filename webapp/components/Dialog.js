@@ -43,7 +43,7 @@ const AboutContent = () => (
     </Grid>
 
     <Box m={1}>
-      <Typography variant="h5">NWB Explorer v0.7.0</Typography>
+      <Typography variant="h5">NWB Explorer v0.7.1</Typography>
     </Box>
 
     <Box m={1}>
