@@ -1,0 +1,31 @@
+name: Docker Image Build NWB Explorer
+
+on:
+  push:
+    branches: [ master, dev*, osb*, test* ]
+  pull_request:
+    branches: [ master, dev*, osb*, test* ]
+
+jobs:
+
+  build:
+
+    runs-on: ubuntu-24.04
+
+    steps:
+    - uses: actions/checkout@v7
+    
+
+    - name: Build the Docker image
+      run: |
+        time DOCKER_BUILDKIT=1 docker build -t mynwbosb -f Dockerfile .
+        
+    - name: Info on Docker image sizes
+      run: |
+        docker images --format tables
+
+    - name: Run the Docker container and list python installs
+      run: |
+        docker run -t --rm --entrypoint /bin/bash mynwbosb  -c "pip freeze && python -V"
+
+        
