@@ -13,7 +13,7 @@
     "customSplash": "geppetto/build/static/splash-animation.gif",
     "properties": {
         "title": "NWB Explorer",
-        "description": "NWB Explorer is an application that can be used by scientists to read, visualize and explore the content of NWB 2 files.",
+        "description": "NWB Explorer is a web-based application that can be used by scientists to read, visualize and explore the content of NWB 2 files.",
         "type": "website",
         "url": "http://live.geppetto.org",
         "icon": "geppetto/style/favicon.png",

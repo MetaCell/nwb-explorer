@@ -11,7 +11,7 @@ on:
 jobs:
   build:
 
-    runs-on: [ubuntu-latest]
+    runs-on: [ubuntu-22.04]
     strategy:
       fail-fast: false
       matrix:
@@ -35,7 +35,8 @@ jobs:
     - name: Install NWBE locally
       run: |
           pip install setuptools # for python 3.12
-          python utilities/install.py
+          pip install -r requirements.txt
+          python utilities/install.py 
 
     - name: Final file info
       run: |
