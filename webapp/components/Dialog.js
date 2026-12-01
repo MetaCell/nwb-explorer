@@ -43,11 +43,11 @@ const AboutContent = () => (
     </Grid>
 
     <Box m={1}>
-      <Typography variant="h5">NWB Explorer v0.7.0</Typography>
+      <Typography variant="h5">NWB Explorer v0.7.1</Typography>
     </Box>
 
     <Box m={1}>
-      <Typography variant="body2" color={fontColor}>
+      <Typography variant="body2">
         NWB Explorer is a web-based application that can be used by scientists to read, visualize and explore the content of NWB:N 2 files.
       </Typography>
     </Box>
@@ -62,7 +62,7 @@ const AboutContent = () => (
     </Box>
 
     <Box m={1}>
-      <Typography variant="body2" color={fontColor}>
+      <Typography variant="body2">
         NWB Explorer is being developed by MetaCell in collaboration with the Silver and Gleeson labs and:
       </Typography>
       <Link href="http://www.opensourcebrain.org" target="_blank">
