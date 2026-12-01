@@ -13,7 +13,15 @@ export const waitData = (message, offAction) => ({
   data: { message, offAction }
 });
 
-export const raiseError = error => ({
-  error,
-  type: RAISE_ERROR
-});
+export const raiseError = error => {
+  const pythonMessage = [error?.ename, error?.evalue]
+    .filter(value => typeof value === "string" && value.trim())
+    .join(": ");
+  const message = [pythonMessage, typeof error === "string" ? error : error?.message]
+    .find(value => typeof value === "string" && value.trim());
+
+  return {
+    error: message || "An unexpected error occurred.",
+    type: RAISE_ERROR
+  };
+};
